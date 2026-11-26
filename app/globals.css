@@ -75,6 +75,27 @@ h1 {
   text-wrap: pretty;
 }
 
+.content-summary {
+  margin: 2rem 0 1.5rem;
+  padding: 0.875rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.total {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.total strong {
+  display: block;
+  color: var(--foreground);
+  font-size: 2rem;
+  font-variant-numeric: tabular-nums;
+}
+
 .landing > a {
   padding: 0.625rem 1rem;
   border: 1px solid transparent;
