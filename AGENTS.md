@@ -1,15 +1,33 @@
 # Diretrizes do repositório
 
+Este projeto é uma implementação do TabNews com Next.js (App Router) e React.
+
+## Estrutura
+
+- `app/page.js` implementa a rota `/`.
+- `app/layout.js` define o layout raiz e os metadados padrão.
+- `app/globals.css` reúne os estilos globais.
+- `app/celebration.js` contém a animação de confete no cliente.
+
 ## Estilo de código
 
-Use JavaScript com JSX, indentação de dois espaços, aspas simples em strings JavaScript e nenhum ponto e vírgula no fim das instruções JavaScript. Use PascalCase nos nomes dos componentes React e siga as convenções de arquivos do Next.js. Escreva os textos da interface em português do Brasil. Ao editar CSS, siga o estilo do código ao redor.
+- Use JavaScript com JSX, dois espaços de indentação, aspas simples em strings JavaScript e omita o ponto e vírgula no fim das instruções.
+- Use PascalCase nos nomes de componentes React e mantenha as convenções de arquivos do Next.js, como `page.js` e `layout.js`.
+- Escreva os textos da interface em português do Brasil. Ao editar CSS, siga as convenções dos estilos próximos.
 
 ## Desenvolvimento e verificação
 
-Use npm e execute os comandos na raiz do repositório. Inclua as alterações em `package-lock.json` junto com as alterações de dependências. Mantenha `node_modules/` e `.next/` fora dos commits.
+Use Node.js 20.9 ou superior e execute os comandos npm na raiz do repositório.
 
-Execute `npm run build` quando alterar a aplicação. Ao alterar a interface, verifique a rota afetada no navegador.
+- `npm install` instala as dependências.
+- `npm run dev` inicia o servidor de desenvolvimento, por padrão em `http://localhost:3000`.
+- `npm run build` gera a versão de produção. Execute esse comando quando alterar a aplicação.
+- `npm start` inicia o servidor de produção após o build.
+
+Ao alterar a interface, abra a rota afetada no navegador e verifique o comportamento alterado. Inclua o `package-lock.json` no mesmo commit que alterar as dependências. Mantenha `node_modules/`, `.next/` e `.codex/` fora dos commits.
 
 ## Commits e pull requests
 
-Use títulos de commit curtos e descritivos em português. Nos pull requests, resuma a alteração, liste as verificações realizadas e vincule a issue relacionada quando houver. Inclua capturas de tela para alterações visíveis na interface.
+- Faça commits atômicos por funcionalidade ou correção. Inclua no mesmo commit os arquivos necessários para a mudança funcionar.
+- Use títulos de commit curtos e descritivos em português.
+- Nos pull requests, resuma a alteração, liste as verificações realizadas e vincule a issue relacionada quando houver. Inclua capturas de tela para mudanças visíveis na interface.
