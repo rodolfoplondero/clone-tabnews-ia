@@ -122,3 +122,8 @@ a:focus-visible {
 .site-header a:focus-visible {
   outline-color: var(--header-foreground);
 }
+
+.confetti {
+  position: fixed !important;
+  pointer-events: none;
+}

@@ -1,4 +1,5 @@
 import { Suspense } from 'react'
+import Celebration from './celebration'
 
 const tabNewsUrl = 'https://www.tabnews.com.br'
 const formatCount = new Intl.NumberFormat('pt-BR')
@@ -30,6 +31,7 @@ async function ContentTotal() {
 export default function Home() {
   return (
     <>
+      <Celebration />
       <header className="site-header">
         <a href="/">TabNews</a>
       </header>
