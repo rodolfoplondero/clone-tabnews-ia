@@ -1,0 +1,8 @@
+# Arquivos gerados
+package-lock.json
+skills-lock.json
+
+# Skills e configurações de agentes mantidas por ferramentas externas
+.agents/
+.claude/
+.codex/

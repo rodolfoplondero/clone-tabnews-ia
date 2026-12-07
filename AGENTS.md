@@ -19,7 +19,7 @@ O projeto usa Next.js 16 e React 19 sem `next.config`, TypeScript ou alias de im
 
 ## Estilo de código
 
-- Use JavaScript com JSX, dois espaços de indentação, aspas simples em strings JavaScript e omita o ponto e vírgula no fim das instruções.
+- Use JavaScript com JSX, dois espaços de indentação, aspas simples em strings JavaScript e omita o ponto e vírgula no fim das instruções. O Prettier aplica essas regras; rode `npm run format` antes de commitar.
 - Use PascalCase nos nomes de componentes React e mantenha as convenções de arquivos do Next.js, como `page.js` e `layout.js`.
 - Escreva os textos da interface em português do Brasil. Ao editar CSS, siga as convenções dos estilos próximos.
 
@@ -32,8 +32,9 @@ Use Node.js 20.9 ou superior e execute os comandos npm na raiz do repositório.
 - `npm run build` gera a versão de produção. Execute esse comando quando alterar a aplicação.
 - `npm start` inicia o servidor de produção após o build.
 - `npm run lint` executa o ESLint.
+- `npm run format` formata os arquivos com o Prettier, e `npm run format:check` apenas confere a formatação.
 
-O lint usa o ESLint com a configuração `eslint-config-next/core-web-vitals` em `eslint.config.mjs`. Não há testes configurados. A verificação é feita com `npm run lint`, `npm run build` e conferindo a rota no navegador.
+O lint usa o ESLint com a configuração `eslint-config-next/core-web-vitals` em `eslint.config.mjs`. Não há testes configurados. O Prettier usa `.prettierrc.json`, e o `eslint-config-prettier` desativa as regras do ESLint que conflitam com ele. A verificação é feita com `npm run format:check`, `npm run lint`, `npm run build` e conferindo a rota no navegador.
 
 Ao alterar a interface, abra a rota afetada no navegador e verifique o comportamento alterado. Inclua o `package-lock.json` no mesmo commit que alterar as dependências. Mantenha `node_modules/`, `.next/` e `.claude/settings.local.json` fora dos commits.
 

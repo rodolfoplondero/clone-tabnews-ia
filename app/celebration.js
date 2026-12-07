@@ -20,10 +20,14 @@ export default function Celebration() {
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
 
     function updateSize() {
-      setSize(motion.matches ? null : {
-        width: window.innerWidth,
-        height: window.innerHeight,
-      })
+      setSize(
+        motion.matches
+          ? null
+          : {
+              width: window.innerWidth,
+              height: window.innerHeight,
+            },
+      )
     }
 
     updateSize()
