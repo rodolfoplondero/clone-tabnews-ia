@@ -34,7 +34,7 @@ Use Node.js 20.9 ou superior e execute os comandos npm na raiz do repositório.
 
 Não há lint nem testes configurados. A verificação é feita com `npm run build` e conferindo a rota no navegador.
 
-Ao alterar a interface, abra a rota afetada no navegador e verifique o comportamento alterado. Inclua o `package-lock.json` no mesmo commit que alterar as dependências. Mantenha `node_modules/`, `.next/` e `.codex/` fora dos commits.
+Ao alterar a interface, abra a rota afetada no navegador e verifique o comportamento alterado. Inclua o `package-lock.json` no mesmo commit que alterar as dependências. Mantenha `node_modules/`, `.next/` e `.claude/settings.local.json` fora dos commits.
 
 ## Commits e pull requests
 
