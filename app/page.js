@@ -1,4 +1,5 @@
 import { Suspense } from 'react'
+import Link from 'next/link'
 import Celebration from './celebration'
 
 const tabNewsUrl = 'https://www.tabnews.com.br'
@@ -33,7 +34,7 @@ export default function Home() {
     <>
       <Celebration />
       <header className="site-header">
-        <a href="/">TabNews</a>
+        <Link href="/">TabNews</Link>
       </header>
       <main className="landing">
         <h1>Em Construção</h1>
