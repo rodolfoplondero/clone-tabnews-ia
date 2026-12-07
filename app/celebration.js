@@ -1,13 +1,22 @@
 'use client'
 
+import dynamic from 'next/dynamic'
 import { useEffect, useState } from 'react'
-import Confetti from 'react-confetti'
+
+// Baixado só quando a animação vai aparecer. Se falhar, a página segue sem confete.
+const Confetti = dynamic(
+  () => import('react-confetti').catch(() => () => null),
+  { ssr: false },
+)
 
 export default function Celebration() {
   const [size, setSize] = useState(null)
   const [finished, setFinished] = useState(false)
 
   useEffect(() => {
+    // Depois da animação não há mais nada para redimensionar.
+    if (finished) return
+
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
 
     function updateSize() {
@@ -24,7 +33,7 @@ export default function Celebration() {
       window.removeEventListener('resize', updateSize)
       motion.removeEventListener('change', updateSize)
     }
-  }, [])
+  }, [finished])
 
   if (!size || finished) return null
 
