@@ -31,8 +31,9 @@ Use Node.js 20.9 ou superior e execute os comandos npm na raiz do repositório.
 - `npm run dev` inicia o servidor de desenvolvimento, por padrão em `http://localhost:3000`.
 - `npm run build` gera a versão de produção. Execute esse comando quando alterar a aplicação.
 - `npm start` inicia o servidor de produção após o build.
+- `npm run lint` executa o ESLint.
 
-Não há lint nem testes configurados. A verificação é feita com `npm run build` e conferindo a rota no navegador.
+O lint usa o ESLint com a configuração `eslint-config-next/core-web-vitals` em `eslint.config.mjs`. Não há testes configurados. A verificação é feita com `npm run lint`, `npm run build` e conferindo a rota no navegador.
 
 Ao alterar a interface, abra a rota afetada no navegador e verifique o comportamento alterado. Inclua o `package-lock.json` no mesmo commit que alterar as dependências. Mantenha `node_modules/`, `.next/` e `.claude/settings.local.json` fora dos commits.
 
